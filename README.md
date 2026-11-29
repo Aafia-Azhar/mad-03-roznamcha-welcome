@@ -66,30 +66,3 @@ rminal in this folder and run these two commands:
    ```
 
 The first build takes several minutes. The untouched starter shows crossed boxes where your work goes.
-
-## Your tasks
-
-Read `lib/main.dart` and `lib/screens/welcome_screen.dart` first; the comments explain the given code. Then do TODO 1 in `lib/main.dart` and TODO 2 to 6 in `lib/screens/welcome_screen.dart` (TODO 2 also edits `pubspec.yaml`). The handout explains each, and shows the design.
-
-## Tests
-
-Run the tests with this command:
-
-```bash
-flutter test
-```
-
-On the untouched starter, 2 tests pass and 9 fail. The two that pass check the given code. The failing tests are expected. GitHub Actions runs the same tests on every push, so it shows a red cross until you finish. When all six TODOs are done, the last line says `All tests passed!`
-
-## My screenshot
-
-![The welcome screen on my phone](screenshot1.png)
-
-
-## AI note
-
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
-
-## Next weeks
-
-Keep this repo. From week 4, each handout tells you how to add that week's starter files to it.
