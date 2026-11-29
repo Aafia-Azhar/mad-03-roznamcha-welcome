@@ -83,9 +83,8 @@ On the untouched starter, 2 tests pass and 9 fail. The two that pass check the g
 
 ## My screenshot
 
-![The welcome screen on my phone](screenshot.png)
+![The welcome screen on my phone](screenshot1.png)
 
-Replace this picture with your own. Take a screenshot of the finished welcome screen on your phone, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
 
 ## AI note
 
