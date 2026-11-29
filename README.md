@@ -49,7 +49,7 @@ On the untouched starter, 2 tests pass and 9 fail. The two that pass check the g
 
 | The welcome screen on my phone | `flutter test` output |
 | :---: | :---: |
-| ![The welcome screen on my phone](screenshot.png) | ![Flutter test results](screenshot1.png) |
+| ![The welcome screen on my phone](screenshot1.png) | ![Flutter test results](screenshot.png) |
 
 ## AI note
 
